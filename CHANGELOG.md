@@ -1,3 +1,8 @@
+## 更新 (v1.1.12)
+
+- 修复：鼠标划词悬浮图标点击后模拟复制被 Windows 拒绝时翻译窗口不弹出
+- 优化：图标取词失败时按“划词取词失败回退目标”进行反馈
+
 ## 更新 (v1.1.11)
 
 - 添加：更新包未成功应用（重启后仍为旧版本）时启动提示，并指引 Velopack 日志位置便于排查
@@ -80,4 +85,4 @@
 - [安装卸载](https://stranslate.zggsong.com/docs/(un)install.html)
 - [FAQ](https://stranslate.zggsong.com/docs/faq.html)
 
-**完整更新日志:** [v1.1.11](https://github.com/libai6666/TransFox/releases/tag/v1.1.11)
+**完整更新日志:** [v1.1.12](https://github.com/libai6666/TransFox/releases/tag/v1.1.12)
